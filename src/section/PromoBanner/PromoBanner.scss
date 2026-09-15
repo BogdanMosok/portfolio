@@ -1,0 +1,97 @@
+.promobanner {
+    padding-top: 100px;
+
+    @media (max-width: 992px) {
+        padding-top: 60px;
+    }
+
+    @media (max-width: 575px) {
+        padding-top: 40px;
+    }
+
+    &__wrapper {
+        background: linear-gradient(261.99deg, #d1068c -19.07%, #1310a6 43.49%, #7e1b5c 102.41%);
+        padding: 50px 141px;
+        border-radius: 20px;
+
+        @media (max-width: 992px) {
+            padding: 40px 30px;
+            border-radius: 16px;
+        }
+
+        @media (max-width: 575px) {
+            padding: 30px 15px;
+            border-radius: 12px;
+        }
+    }
+
+    &__title {
+        font-family: var(--font-family);
+        font-weight: 700;
+        font-size: 60px;
+        line-height: 100%;
+        letter-spacing: -0.01em;
+        color: #fff;
+        padding-bottom: 15px;
+        text-align: center;
+
+        @media (max-width: 992px) {
+            font-size: 38px;
+        }
+
+        @media (max-width: 575px) {
+            font-size: 26px;
+        }
+    }
+
+    &__subtitle {
+        font-family: var(--font-family);
+        font-weight: 400;
+        font-size: 38px;
+        line-height: 120%;
+        letter-spacing: -0.01em;
+        text-align: center;
+        text-transform: capitalize;
+        color: #fff;
+
+        @media (max-width: 992px) {
+            font-size: 24px;
+        }
+
+        @media (max-width: 575px) {
+            font-size: 18px;
+        }
+    }
+
+    &__submark {
+        font-weight: 700;
+    }
+
+    &__timer {
+        font-family: var(--font-family);
+        font-weight: 400;
+        font-size: 86px;
+        line-height: 120%;
+        letter-spacing: -0.01em;
+        text-align: center;
+        text-transform: capitalize;
+        color: #fff;
+        padding: 20px 0;
+
+        @media (max-width: 992px) {
+            font-size: 42px;
+        }
+
+        @media (max-width: 575px) {
+            font-size: 24px;
+            padding: 12px 0;
+        }
+    }
+
+    &__btnblock {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 71px;
+    }
+}

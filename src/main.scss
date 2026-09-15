@@ -1,0 +1,17 @@
+@use "./style/vendor/normalize.css";
+@use "./style/vars" as *;
+@use "./style/fonts" as *;
+@use "./style/settings" as *;
+@use "./style/mixins" as *;
+
+@use "./components/Header/Header" as *;
+@use "./components/NavBar/NavBar" as *;
+@use "./section/Hero/Hero.scss" as *;
+@use "./section/About/About.scss" as *;
+@use "./components/ProductCard/ProductCard.scss" as *;
+@use "./section/BestSeller/BestSeller.scss" as *;
+@use "./section/Testimonial/Testimonial.scss" as *;
+@use "./components/TestimonialCard/TestimonialCard.scss" as *;
+@use "./section/PromoBanner/PromoBanner.scss" as *;
+@use "./section/Guide/Guide.scss" as *;
+@use "./components/Footer/Footer.scss" as *;

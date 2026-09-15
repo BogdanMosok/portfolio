@@ -1,0 +1,28 @@
+@use "mixins" as *;
+
+:root {
+  --font-family: "AeonikTRIAL", sans-serif;
+  --font-family-accent: "Satoshi", sans-serif;
+  --text-color: #000000;
+  --lighttext-color: #ffffff;
+  --content-width: 1290px;
+  --container-offset: 75px;
+  --container-width: calc(var(--content-width) + (var(--container-offset) * 2));
+
+  @media (max-width: 1024px) {
+    --container-offset: 40px;
+  }
+  @media (max-width: 768px) {
+    --container-offset: 20px;
+  }
+  @media (max-width: 480px) {
+    --container-offset: 15px;
+  }
+}
+
+.container {
+  max-width: var(--container-width); 
+  padding-left: var(--container-offset); 
+  padding-right: var(--container-offset); 
+  margin: 0 auto;
+}

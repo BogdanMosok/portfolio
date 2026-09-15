@@ -1,0 +1,133 @@
+.ProductCard {
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+
+    &__topbg {
+        background-color: #F0F0F0;
+        width: 100%;
+        min-height: 280px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+
+        @media (max-width: 575px) {
+            min-height: 240px;
+        }
+    }
+
+    &__top {
+        padding: 20px 20px 0 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+
+        .ProductCard__info {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .ProductCard__badge {
+            font-family: var(--font-family);
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 98%;
+            letter-spacing: -0.01em;
+            color: #000;
+        }
+
+        .ProductCard__rating {
+            color: #ffa843;
+            font-size: 18px;
+            line-height: 1;
+            cursor: default;
+        }
+
+        .ProductCard__loveicon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-left: auto; 
+        }
+    }
+
+    &__imageblock {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10px;
+        flex: 1;
+
+        img {
+            max-width: 100%;
+            max-height: 220px;
+            object-fit: contain;
+
+            @media (max-width: 575px) {
+                max-height: 180px;
+            }
+        }
+    }
+
+    &__bottom {
+        display: flex;
+        justify-content: space-between;
+        align-items: center; 
+        padding: 16px 20px;
+        background-color: #fff;
+
+        @media (max-width: 575px) {
+            padding: 12px 15px;
+            gap: 10px;
+        }
+    }
+
+    &__main-info {
+        display: flex;
+        flex-direction: column;
+        gap: 4px; 
+    }
+
+    &__name {
+        font-size: 15px;
+        font-weight: 400;
+        color: #111;
+        margin: 0;
+
+        @media (max-width: 575px) {
+            font-size: 13px;
+        }
+    }
+
+    &__binfo {
+        display: flex;
+        align-items: center;
+        gap: 8px; 
+    }
+
+    &__old-price {
+        font-size: 14px;
+        color: #aaa;
+        text-decoration: line-through;
+        margin: 0;
+
+        @media (max-width: 575px) {
+            font-size: 12px;
+        }
+    }
+
+    &__price {
+        font-size: 14px;
+        font-weight: 600;
+        color: #000;
+        margin: 0;
+
+        @media (max-width: 575px) {
+            font-size: 13px;
+        }
+    }
+}

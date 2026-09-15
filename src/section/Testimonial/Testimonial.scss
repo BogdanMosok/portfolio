@@ -1,0 +1,60 @@
+.testimonial {
+    &__wrapper {
+        background-color: #f0f0f0;
+        padding-top: 67px;
+        padding-bottom: 50px;
+        border-radius: 20px;
+
+        @media (max-width: 992px) {
+            padding-top: 40px;
+            padding-bottom: 30px;
+            border-radius: 16px;
+        }
+
+        @media (max-width: 575px) {
+            padding-top: 30px;
+            padding-bottom: 20px;
+            border-radius: 12px;
+        }
+    }
+
+    &__title {
+        font-family: var(--font-family);
+        font-weight: 400;
+        font-size: 50px;
+        line-height: 100%;
+        letter-spacing: -0.01em;
+        color: #000;
+        padding-left: 21px;
+        padding-bottom: 50px;
+
+        @media (max-width: 992px) {
+            font-size: 34px;
+            padding-bottom: 30px;
+        }
+
+        @media (max-width: 575px) {
+            font-size: 24px;
+            padding-left: 15px;
+            padding-bottom: 20px;
+        }
+    }
+
+    &__cardcontent {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr); 
+        gap: 15px;
+        padding-left: 21px;
+        padding-right: 21px;
+
+        @media (max-width: 992px) {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        @media (max-width: 575px) {
+            grid-template-columns: 1fr;
+            padding-left: 15px;
+            padding-right: 15px;
+        }
+    }
+}
