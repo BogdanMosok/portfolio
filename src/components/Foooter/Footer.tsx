@@ -2,7 +2,7 @@ import footerlogo from '../../assets/FooterLogo.svg';
 import email from '../../assets/Message.svg';
 import call from '../../assets/Call.svg';
 import timec from '../../assets/Time-Circle.svg';
-import facebookIcon from '../../assets/fb.svg';
+import facebookIcon from '../../assets/FB.svg';
 import instagramIcon from '../../assets/IG.svg';
 import whatsappIcon from '../../assets/WA.svg';
 import googlePlay from '../../assets/gp.png';
