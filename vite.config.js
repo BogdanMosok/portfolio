@@ -3,5 +3,5 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  base: './', // важно: относительные пути
+  base: './', // Keep generated asset URLs relative for static hosting.
 })
