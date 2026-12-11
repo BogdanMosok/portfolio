@@ -26,6 +26,7 @@ A responsive restaurant website focused on menu discovery, restaurant details, a
 **Tech:** React 19 · Vite 7 · Sass / SCSS
 
 [Source code](https://github.com/BogdanMosok/portfolio/tree/cheffest-project)
+[Live demo]([https://github.com/BogdanMosok/portfolio/tree/cheffest-project](https://cute-kitten-a20e35.netlify.app/))
 
 ### Fofood
 
@@ -34,6 +35,7 @@ A responsive bakery and food shop application with product categories, product d
 **Tech:** React 19 · TypeScript · Vite 8 · Sass / SCSS · React Router · GSAP
 
 [Source code](https://github.com/BogdanMosok/portfolio/tree/Fofood)
+[Live demo]([https://fofoodproject.netlify.app/])
 
 ### Bistroblis
 
@@ -43,6 +45,7 @@ A responsive restaurant website with home, about, menu, gallery, and contact sec
 
 [Source code](https://github.com/BogdanMosok/portfolio/tree/bistroblis)
 
+
 ### Recidiviz Project
 
 A single-page site presenting criminal justice reform and recidivism reduction initiatives, with sections for programs, partnerships, press, and locations.
@@ -50,6 +53,7 @@ A single-page site presenting criminal justice reform and recidivism reduction i
 **Tech:** React 19 · Vite 8 · Sass / SCSS · ESLint
 
 [Source code](https://github.com/BogdanMosok/portfolio/tree/Recidiviz-project)
+[Live demo]([https://recidiviz.netlify.app/])
 
 ### GreenShop
 
@@ -68,6 +72,7 @@ A responsive skincare landing page with a product showcase, mobile navigation, a
 **Tech:** React 19 · TypeScript · Vite 8 · Sass / SCSS · GSAP
 
 [Source code](https://github.com/BogdanMosok/portfolio/tree/xtragleam)
+[Live demo]([https://xtragleam1.netlify.app/])
 
 No live demo URLs are published in these project branches, so each project links to its source branch.
 
