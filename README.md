@@ -1,98 +1,80 @@
-# ChefFest
+<h1 align="center">Bohdan Moskovchenko</h1>
 
-**A responsive restaurant website focused on menu discovery, restaurant details, and customer reviews.** ChefFest is a front-end portfolio project built with React and Vite.
+<p align="center">Frontend Developer · Aspiring Full-Stack Developer</p>
+<p align="center">Gdańsk, Poland</p>
 
-[![React](https://img.shields.io/badge/React-19-149eca?logo=react&logoColor=white)](https://react.dev/)
-[![Vite](https://img.shields.io/badge/Vite-7-646cff?logo=vite&logoColor=white)](https://vite.dev/)
+I am a Computer Science engineering student at WSB Merito University, interested in building clear, responsive web applications. I work mainly with modern frontend tools and am growing my experience with APIs, backend development, and databases through personal projects.
 
-## Features
+## Technology stack
 
-- Responsive restaurant landing page with reusable React components.
-- Menu cards with category filtering and dish imagery.
-- Restaurant story, achievements, franchise information, and customer reviews.
-- Embedded video and Google Maps location.
-- Inter typography and SCSS-based component and page styles.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,sass,tailwind,vite,python,django,postgres,git,github,vscode,figma,netlify&perline=8" alt="HTML, CSS, JavaScript, TypeScript, React, Sass, Tailwind CSS, Vite, Python, Django, PostgreSQL, Git, GitHub, VS Code, Figma, and Netlify" />
+</p>
 
-> This repository contains the front-end interface. Newsletter, ordering, and franchise calls to action are presentation elements; no submission or checkout API is connected.
+**Frontend** · HTML5 · CSS3 · JavaScript · TypeScript · React · Sass / SCSS · Tailwind CSS · Vite
 
-## Tech stack
+**Backend & data** · Python · Django · Django REST Framework · REST APIs · PostgreSQL · SQL
 
-- React 19
-- Vite 7
-- Sass / SCSS
-- React Icons
-- ESLint 9
+**Tools** · Git · GitHub · VS Code · Netlify · Figma
 
-## Project structure
+## Featured projects
 
-```text
-.
-├── public/
-│   └── fonts/              # Inter font files copied as static assets
-├── src/
-│   ├── assets/             # Restaurant photography, icons, and logos
-│   ├── components/         # Header, navigation, menu cards, buttons, footer
-│   ├── pages/              # Landing-page sections
-│   └── styles/
-│       ├── blocks/         # Shared SCSS foundations
-│       ├── main.scss       # SCSS entry point
-│       └── main.css        # Compiled stylesheet used by the app
-├── index.html
-├── package.json
-├── vite.config.js
-└── eslint.config.js
-```
+### ChefFest
 
-## Getting started
+A responsive restaurant website focused on menu discovery, restaurant details, and customer reviews.
 
-### Requirements
+**Tech:** React 19 · Vite 7 · Sass / SCSS
 
-- Node.js `^20.19.0` or `>=22.12.0`
-- npm
+[Source code](https://github.com/BogdanMosok/portfolio/tree/cheffest-project)
 
-### Install dependencies
+### Fofood
 
-```bash
-npm ci
-```
+A responsive bakery and food shop application with product categories, product details, cart and favorites state, and GSAP motion.
 
-### Start the development server
+**Tech:** React 19 · TypeScript · Vite 8 · Sass / SCSS · React Router · GSAP
 
-```bash
-npm run dev
-```
+[Source code](https://github.com/BogdanMosok/portfolio/tree/Fofood)
 
-Vite prints the local URL, usually `http://localhost:5173`.
+### Bistroblis
 
-When editing styles, run the Sass watcher in a second terminal:
+A responsive restaurant website with home, about, menu, gallery, and contact sections.
 
-```bash
-npm run sass-watch
-```
+**Tech:** React 19 · Vite 8 · Sass / SCSS · React Router
 
-### Build and preview
+[Source code](https://github.com/BogdanMosok/portfolio/tree/bistroblis)
 
-```bash
-npm run build
-npm run preview
-```
+### Recidiviz Project
 
-The production site is written to `dist/`. The build compiles `src/styles/main.scss` before Vite bundles the app.
+A single-page site presenting criminal justice reform and recidivism reduction initiatives, with sections for programs, partnerships, press, and locations.
 
-### Lint
+**Tech:** React 19 · Vite 8 · Sass / SCSS · ESLint
 
-```bash
-npm run lint
-```
+[Source code](https://github.com/BogdanMosok/portfolio/tree/Recidiviz-project)
 
-## Deployment
+### GreenShop
 
-The project is suitable for Netlify. Set the build command to `npm run build` and the publish directory to `dist`. The repository does not include a Netlify-specific configuration file; configure these values in the Netlify site settings if needed.
+A full-stack e-commerce application for indoor plants and gardening products, connecting a React storefront to a Django REST API and PostgreSQL.
 
-## Screenshots
+**Status:** Active development
 
-No screenshots are currently included in the repository.
+**Tech:** React 19 · TypeScript · Vite 8 · Sass / SCSS · Python · Django · Django REST Framework · PostgreSQL
 
-## Author
+[Source code](https://github.com/BogdanMosok/portfolio/tree/full-stack-greenshop-project)
 
-[Bogdan Mosok on GitHub](https://github.com/BogdanMosok)
+### Xtragleam
+
+A responsive skincare landing page with a product showcase, mobile navigation, and GSAP animations.
+
+**Tech:** React 19 · TypeScript · Vite 8 · Sass / SCSS · GSAP
+
+[Source code](https://github.com/BogdanMosok/portfolio/tree/xtragleam)
+
+No live demo URLs are published in these project branches, so each project links to its source branch.
+
+## Education
+
+**WSB Merito University** — Computer Science (Engineering Degree)
+
+## Contact
+
+[GitHub profile](https://github.com/BogdanMosok)
