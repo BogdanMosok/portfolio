@@ -1,0 +1,125 @@
+
+@use "../../style/mixins" as *;
+
+.testimonials {
+  padding: 10px 0 35px;
+
+  &__container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 10px;
+    box-sizing: border-box;
+  }
+
+  &__swiper {
+    width: 100%;
+    height: auto;
+    padding-bottom: 55px;
+    box-sizing: border-box;
+    overflow: hidden;
+
+    .swiper-slide {
+      height: auto;
+    }
+
+    .swiper-pagination {
+      position: absolute;
+      bottom: 0 !important;
+      left: 0;
+      width: 100%;
+      background-color: transparent;
+    }
+
+    .swiper-pagination-bullet {
+      width: 12px;
+      height: 12px;
+      background-color: var(--pink-50);
+      border-radius: 100%;
+      opacity: 1;
+      transition: 0.3s ease;
+    }
+
+    .swiper-pagination-bullet-active {
+      background-color: var(--pink-100);
+    }
+  }
+
+  &__card {
+    background-color: #ffffff;
+    border-radius: 16px;
+
+    width: 100%;
+    min-width: 0;
+    min-height: 340px;
+    height: 100%;
+
+    box-sizing: border-box;
+
+    padding: 32px 40px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  &__avatar {
+    width: 80px;
+    height: 80px;
+    flex-shrink: 0;
+
+    border-radius: 100%;
+    object-fit: cover;
+
+    margin-bottom: 16px;
+  }
+
+  &__title {
+    font-weight: 700;
+    font-size: 18px;
+    letter-spacing: -0.04em;
+    color: var(--black-100);
+
+    margin-bottom: 8px;
+  }
+
+  &__stars {
+    display: flex;
+    gap: 6px;
+
+    margin-bottom: 18px;
+
+    span {
+      color: var(--yellow);
+      font-size: 20px;
+    }
+  }
+
+  &__description {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 200%;
+    letter-spacing: -0.04em;
+    color: var(--black-50);
+
+    margin: 0 0 16px;
+
+    width: 100%;
+    max-width: 500px;
+    min-width: 0;
+
+    white-space: normal;
+    overflow-wrap: break-word;
+    word-break: normal;
+  }
+
+  &__name {
+    font-family: var(--second-family);
+    font-weight: 400;
+    font-size: 14px;
+    letter-spacing: -0.02em;
+    color: var(--pink-100);
+
+    margin-bottom: 32px;
+  }
+}

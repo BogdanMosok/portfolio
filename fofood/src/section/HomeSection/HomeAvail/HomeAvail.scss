@@ -1,0 +1,33 @@
+.homeavail {
+    padding-top: 150px;
+    padding-bottom: 75px;
+
+
+    &__explore {
+        font-family: var(--second-family);
+        font-weight: 400;
+        font-size: 28px;
+        letter-spacing: -0.02em;
+        color: var(--pink-100);
+        text-align: center;
+        padding-bottom: 16px;
+    }
+
+    &__dmenu {
+        font-weight: 700;
+        font-size: 54px;
+        letter-spacing: -0.04em;
+        color: var(--black-100);
+        text-align: center;
+        padding-bottom: 40px;
+    }
+
+    &__item {
+        display: grid;
+        grid-template-columns: repeat(3, 260px);
+        grid-template-rows: repeat(2, 260px);
+        gap: 40px;
+    }
+
+    &__list { max-width: 860px; margin: 0 auto; }
+}

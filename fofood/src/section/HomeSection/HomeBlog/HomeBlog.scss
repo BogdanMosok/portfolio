@@ -1,0 +1,55 @@
+@use "../../../style/mixins" as *;
+
+.homeblog {
+    padding-bottom: 150px;
+    &__subtitle {
+        font-family: var(--second-family);
+        font-weight: 400;
+        font-size: 28px;
+        letter-spacing: -0.02em;
+        color: var(--pink-100);
+        text-align: center;
+        padding-bottom: 16px;
+    }
+
+    &__title {
+        font-family: var(--font-family);
+        font-weight: 700;
+        font-size: 54px;
+        letter-spacing: -0.04em;
+        color: var(--black-100);
+        text-align: center;
+        padding-bottom: 64px;
+    }
+
+    &__list {
+        @include flex;
+        gap: 24px;
+
+
+        &-title {
+            font-family: var(--font-family);
+            font-weight: 600;
+            font-size: 22px;
+            line-height: 164%;
+            letter-spacing: -0.04em;
+            color: var(--black-100);
+            padding-bottom: 24px;
+        }
+    }
+
+    &__img {
+        border-radius: 16px;
+        width: 364px;
+        height: 250px;
+        padding-bottom: 24px;
+    }
+    &__link{
+        font-family: var(--second-family);
+        font-weight: 400;
+        font-size: 16px;
+        letter-spacing: -0.01em;
+        text-align: center;
+        color: var(--pink-100);
+    }
+}

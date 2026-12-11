@@ -1,0 +1,29 @@
+.HeroCard {
+  padding-top: 90px;
+  padding-bottom: 102px;
+
+  &__title {
+    font-family: var(--second-family);
+    font-weight: 400;
+    font-size: 28px;
+    letter-spacing: -0.02em;
+    color: var(--black-50);
+    text-align: center;
+    padding-bottom: 16px;
+
+  }
+
+  &__mark {
+    color: var(--pink-100);
+
+  }
+
+  &__subtitle {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 70px;
+    letter-spacing: -0.04em;
+    color: var(--black-100);
+    text-align: center;
+  }
+}

@@ -1,0 +1,27 @@
+.abouttestimonials{
+    padding-bottom: 150px;
+    &__container{
+        background-image: url('../../../assets/testBg.png');
+        max-width: 1139px;
+         padding: 80px 272px 80px 272px;
+         background-repeat: no-repeat;
+    }
+    &__subtitle{
+       text-align: center;
+       font-family: var(--second-family);
+        font-weight: 400;
+        font-size: 28px;
+        letter-spacing: -0.02em;
+        color: var(--pink-100);
+        padding-bottom: 16px;
+    }
+    &__title{
+        font-family: var(--font-family);
+        font-weight: 700;
+        font-size: 54px;
+        letter-spacing: -0.04em;
+        text-align: center;
+        color: var(--black-100);
+        padding-bottom: 48px;
+    }
+}

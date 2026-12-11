@@ -1,0 +1,49 @@
+@use "../../../style/mixins" as *;
+
+.availproduct-card {
+    border: 1px solid var(--grey-10);
+    border-radius: 16px;
+    width: 260px;
+    height: 260px;
+    background: #fff;
+    transition: 0.3s ease-in-out;
+
+    &-title {
+        font-family: var(--font-family);
+        font-weight: 700;
+        font-size: 24px;
+        letter-spacing: -0.04em;
+        text-align: center;
+        color: var(--black-100);
+        padding-bottom: 4px;
+    }
+
+    &-img {
+        display: block;
+        width: 130px;
+        height: 130px;
+        object-fit: contain;
+
+        margin: 21px auto;
+    }
+
+    &-avail {
+        font-family: var(--second-family);
+        font-weight: 400;
+        font-size: 20px;
+        letter-spacing: -0.01em;
+        color: var(--pink-100);
+        padding-bottom: 32px;
+        text-align: center;
+    }
+}
+
+.availproduct-card:hover {
+    border: 1px solid var(--pink-100);
+    border-radius: 16px;
+    width: 260px;
+    height: 260px;
+    box-shadow: 0 9px 10px 0 rgba(5, 12, 17, 0.17);
+    background: #fff;
+    cursor: pointer;
+}

@@ -1,0 +1,154 @@
+@use "./style/vendor/normalize.css";
+@use "./style/vars" as *;
+@use "./style/fonts" as *;
+@use "./style/settings" as *;
+@use "./style/mixins" as *;
+
+@use './pages/About/About.scss' as *;
+
+
+//components
+
+@use './components/Header/Header.scss' as *;
+@use './components/ProductCard/AvailProductCard/AvailProductCard.scss' as *;
+@use './components/ProductCard/PopularMenuCard/PopularMenuCard.scss' as *;
+@use './components/Testimonials/Testimonials.scss' as *;
+@use './components//Foooter/Footer.scss' as *;
+@use './components/Hero/Hero.scss' as *;
+
+
+//section
+@use './section/HomeSection/HeroHome/HeroHome.scss' as *;
+@use './section/HomeSection/HomeAvail/HomeAvail.scss' as *;
+@use './section/HomeSection/HomeAbout/HomeAbout.scss' as *;
+@use './section/HomeSection/HomePopular/HomePopular.scss' as *;
+@use './section/HomeSection/HomeTestimonials/HomeTestimonials.scss' as *;
+@use './section/HomeSection/HomeBlog/HomeBlog.scss' as *;
+
+@use './section/AboutSection/AboutUs/AboutUs.scss' as *;
+@use './section/AboutSection/AboutValues/AboutValues.scss' as * ;
+@use './section/AboutSection/AboutStory/AboutStory.scss' as *;
+@use './section/AboutSection/AboutChefs/AboutChefs.scss' as *;
+@use './section/AboutSection/AboutTestimonials/AboutTestimonials.scss' as *;
+
+//pages
+@use './pages/Home/Home.scss' as *;
+
+/* Responsive layout for the 1440px Figma reference. */
+@media (max-width: 1150px) {
+  .header__container { gap: 18px; }
+  .header__nav-list { gap: 22px; }
+  .header__actions { gap: 14px; }
+  .header__action span { display: none; }
+  .herohome__right-img { width: min(52vw, 690px); height: auto; }
+  .homeabout__container, .aboutus__container { gap: 40px; }
+  .homeabout__left, .aboutus__left { gap: 12px; }
+  .homeabout__boy, .homeabout__girl, .aboutus__boy, .aboutus__girl { width: min(20vw, 259px); height: auto; aspect-ratio: 259 / 378; }
+  .footer__center { gap: 38px; }
+}
+
+@media (max-width: 767px) {
+  .container { padding-left: 20px; padding-right: 20px; }
+  .header__container { min-height: 72px; flex-wrap: wrap; }
+  .header__menu-toggle { display: inline-flex; align-items: center; justify-content: center; order: 2; }
+  .header__nav { display: none; order: 4; flex: 0 0 100%; }
+  .header__nav--open { display: block; }
+  .header__nav-list { align-items: stretch; flex-direction: column; gap: 0; padding: 8px 0 16px; }
+  .header__nav-list > li { padding: 10px 0; }
+  .header__pages details { width: 100%; }
+  .header__dropdown { position: static; box-shadow: none; margin-top: 10px; }
+  .header__actions { order: 3; gap: 12px; }
+  .header__contact { display: none; }
+  .header__action img { width: 19px; height: 19px; }
+  .herohome__container { display: flex; flex-direction: column; align-items: stretch; padding-top: 44px; padding-bottom: 48px; }
+  .herohome__left { max-width: none; }
+  .herohome__subtitle { font-size: 22px; }
+  .herohome__title { font-size: clamp(40px, 10vw, 58px); line-height: 1.08; padding: 8px 0 16px; }
+  .herohome__descr { max-width: 360px; font-size: 16px; line-height: 1.7; padding-bottom: 22px; }
+  .herohome__btn-block { padding-bottom: 28px; }
+  .herohome__customers { padding-bottom: 24px; }
+  .herohome__download { margin-bottom: 10px; }
+  .herohome__download-img img { width: min(44vw, 175px); height: auto; }
+  .herohome__right { justify-content: center; margin: 20px -20px -30px; }
+  .herohome__right { position: relative; left: auto; top: auto; }
+  .herohome__container { height: auto; }
+  .herohome__right-img { width: min(100%, 520px); height: auto; }
+  .homeavail { padding-top: 72px; padding-bottom: 64px; }
+  .homeavail__explore, .homepopular__subtitle, .homeblog__subtitle, .hometestimonials__subtitle { font-size: 22px; padding-bottom: 8px; }
+  .homeavail__dmenu, .homepopular__title, .homeblog__title, .hometestimonials__title, .aboutus__title, .about-story__title, .aboutchefs__title { font-size: clamp(32px, 8vw, 42px); line-height: 1.15; }
+  .homeavail__dmenu { padding-bottom: 26px; }
+  .homeavail__item { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  .availproduct-card { width: 100%; height: auto; min-height: 175px; padding: 12px; }
+  .availproduct-card:hover { width: 100%; height: auto; }
+  .availproduct-card-img { width: min(100px, 28vw); height: min(100px, 28vw); margin: 4px auto 10px; }
+  .availproduct-card-title { font-size: 18px; }
+  .availproduct-card-avail { font-size: 16px; padding-bottom: 4px; }
+  .homeabout__container, .aboutus__container { flex-direction: column; align-items: stretch; gap: 30px; padding-top: 30px; padding-bottom: 80px; }
+  .homeabout__left, .aboutus__left { justify-content: center; width: 100%; }
+  .homeabout__boy, .homeabout__girl, .aboutus__boy, .aboutus__girl { width: calc(50% - 6px); max-width: 220px; height: auto; aspect-ratio: 259 / 378; border-radius: 16px; }
+  .homeabout__boy, .aboutus__boy { margin-bottom: 36px; }
+  .homeabout__girl, .aboutus__girl { margin-top: 36px; }
+  .homeabout__right, .aboutus__right { max-width: none; }
+  .homeabout__title { font-size: clamp(36px, 9vw, 48px); white-space: normal; }
+  .homeabout__btn { margin-bottom: 0; }
+  .homepopular { padding-bottom: 80px; }
+  .homepopular__title, .homeblog__title { padding-bottom: 34px; }
+  .homepopular__menu { padding-bottom: 44px; }
+  .homepopular__menu-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 14px; }
+  .popularmenucard__img { width: 100%; aspect-ratio: 1; object-fit: contain; }
+  .popularmenucard__title { font-size: 16px; }
+  .popularmenucard__price { font-size: 16px; }
+  .homepopular__menu-btnblock { padding: 12px 0 0; justify-content: center; }
+  .homepopular__menu-btn { width: auto; height: auto; padding: 12px 20px; }
+  .homepopular__menu-love { width: 38px; height: 38px; }
+  .hometestimonials { padding-bottom: 80px; }
+  .hometestimonials__container, .abouttestimonials__container { width: calc(100% - 40px); padding: 42px 18px; background-size: cover; }
+  .testimonials__card { padding: 26px 18px; }
+  .testimonials__description { font-size: 14px; }
+  .homeblog { padding-bottom: 80px; }
+  .homeblog__list { display: grid; grid-template-columns: 1fr; gap: 28px; }
+  .homeblog__item { min-width: 0; }
+  .homeblog__img { width: 100%; height: auto; aspect-ratio: 364 / 250; padding-bottom: 12px; }
+  .homeblog__list-title { font-size: 19px; line-height: 1.4; padding-bottom: 12px; }
+  .footer { padding-top: 48px; }
+  .footer__top { flex-direction: column; gap: 20px; padding-bottom: 36px; }
+  .footer__top-title { font-size: 34px; }
+  .footer__top-form { flex-wrap: wrap; }
+  .footer__top-input { width: 100%; min-height: 54px; }
+  .footer__top-btn { width: auto; min-height: 54px; padding: 14px 24px; }
+  .footer__center { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 20px; padding: 36px 0; }
+  .footer__info { grid-column: 1 / -1; }
+  .footer__contacts-descr { font-size: 14px; }
+  .footer__apps { display: flex; flex-direction: column; gap: 10px; }
+  .footer__apps img { width: min(100%, 175px); height: auto; }
+  .footer__col-list { gap: 14px; }
+  .footer__copyright { font-size: 13px; }
+  .HeroCard { padding: 54px 0; }
+  .HeroCard__subtitle { font-size: clamp(42px, 12vw, 58px); }
+  .aboutvalues { padding-bottom: 70px; }
+  .aboutvalues__list { display: grid; grid-template-columns: 1fr; gap: 28px; }
+  .aboutvalues__item:nth-child(n) { margin: 0; }
+  .about-story { padding-bottom: 80px; }
+  .about-story__container { grid-template-columns: 1fr; gap: 28px; }
+  .aboutchefs { padding: 50px 0; }
+  .aboutchefs__header { margin-bottom: 24px; }
+  .aboutchefs__list { grid-template-columns: 1fr; gap: 22px; }
+  .aboutchefs__item { padding-top: 0; }
+  .aboutchefs__image-wrapper { max-width: 300px; margin: 0 auto 16px; }
+  .aboutchefs__name { font-size: 20px; }
+  .aboutchefs__role { font-size: 16px; }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .homeavail__item { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+  .availproduct-card, .availproduct-card:hover { width: 100%; }
+  .homepopular__menu-list { column-gap: 24px; row-gap: 40px; }
+  .homeblog__list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .homeblog__img { width: 100%; height: auto; aspect-ratio: 364 / 250; }
+  .footer__center { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
