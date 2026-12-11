@@ -1,0 +1,27 @@
+@use "mixins" as *;
+
+:root {
+  --font-family: "Figtree", sans-serif;
+  --second-family: "Fredoka", sans-serif;
+  --pink-100: #db6885;
+	--pink-50: #ffd3d7;
+	--pink-25: #f5eaeb;
+	--pink-10: #fff4f5;
+	--black-100: #2f3137;
+	--black-50: #707070;
+	--grey-10: #c7c7c7;
+	--yellow: #ffc107;
+  --whitec: #fff;
+  --content-width: 1140px;
+  --container-offset: 150px;
+  --container-width: calc(var(--content-width) + (var(--container-offset) * 2));
+
+}
+
+.container {
+  max-width: var(--container-width);
+  width: 100%;
+  padding-left: clamp(20px, 10.42vw, var(--container-offset));
+  padding-right: clamp(20px, 10.42vw, var(--container-offset));
+  margin: 0 auto;
+}

@@ -1,0 +1,19 @@
+.site-header { position: relative; z-index: 20; }
+.header {
+  &__container { display: flex; align-items: center; justify-content: space-between; gap: 30px; min-height: 87px; padding-top: 12px; padding-bottom: 12px; }
+  &__logo { flex: 0 0 auto; display: flex; align-items: center; }
+  &__logo img { width: 118px; height: auto; object-fit: contain; }
+  &__nav-list { display: flex; align-items: center; gap: clamp(20px, 4vw, 64px); }
+  &__nav-link { display: inline-flex; align-items: center; gap: 4px; color: var(--black-100); font-weight: 500; font-size: 16px; letter-spacing: -.04em; white-space: nowrap; }
+  &__nav-link:hover, &__dropdown a:hover { color: var(--pink-100); }
+  &__pages { position: relative; }
+  &__pages summary { cursor: pointer; list-style: none; }
+  &__pages summary::-webkit-details-marker { display: none; }
+  &__dropdown { position: absolute; top: calc(100% + 12px); left: -16px; display: grid; gap: 14px; min-width: 165px; padding: 18px; border: 1px solid var(--pink-50); border-radius: 12px; background: #fff; box-shadow: 0 8px 24px #2f31371a; }
+  &__dropdown a { color: var(--black-100); white-space: nowrap; }
+  &__actions { display: flex; align-items: center; gap: 22px; }
+  &__action { display: inline-flex; align-items: center; gap: 8px; color: var(--black-100); font-size: 16px; white-space: nowrap; }
+  &__action img { width: 20px; height: 20px; object-fit: contain; }
+  &__contact { flex: 0 0 auto; }
+  &__menu-toggle { display: none; color: var(--black-100); }
+}

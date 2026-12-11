@@ -1,0 +1,80 @@
+
+@use "../../../style/mixins" as *;
+
+.homeabout {
+  &__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 100px;
+    padding-bottom: 150px;
+
+  }
+
+  &__left {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    flex-shrink: 0;
+  }
+
+  &__boy,
+  &__girl {
+    width: 259px;
+    height: 378px;
+    object-fit: cover;
+    border-radius: 20px;
+  }
+
+  &__boy {
+    margin-bottom: 58px;
+  }
+
+  &__girl {
+    margin-top:58px;
+  }
+
+  &__right {
+    max-width: 410px;
+    width: 100%;
+  }
+
+  &__subtitle {
+        font-family: var(--second-family);
+        font-weight: 400;
+        font-size: 28px;
+        letter-spacing: -0.02em;
+        color: var(--pink-100);
+        padding-bottom: 16px;
+  }
+
+  &__title {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 54px;
+    line-height: 1.2;
+    letter-spacing: -0.04em;
+    color: var(--black-100);
+    margin-bottom: 16px;
+    white-space: nowrap;
+  }
+
+  &__descr {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 200%;
+    letter-spacing: -0.02em;
+    color: var(--black-50);
+    margin-bottom: 24px;
+  }
+
+  &__btn {
+    border: 1px solid var(--pink-100);
+    border-radius: 32px;
+    padding: 20px 40px;
+    width: 153px;
+    height: 59px;
+    margin-bottom: 60px;
+  }
+}

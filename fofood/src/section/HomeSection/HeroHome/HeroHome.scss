@@ -1,0 +1,119 @@
+@use "../../../style/mixins" as *;
+
+
+.herohome {
+    position: relative;
+    overflow: hidden;
+
+    &__container {
+        @include flex;
+        align-items: center;
+        justify-content: space-between;
+        position: relative;
+        padding-top: 85px;
+        padding-bottom: 81px;
+    }
+
+    &__left {
+        max-width: 633px;
+        z-index: 2;
+    }
+
+        &__right {
+            position: relative;
+            display: flex;
+            align-items: center;
+
+            &-img {
+                position: relative;
+                width: 690px;
+                height: 743px;
+                object-fit: contain;
+                z-index: 10;
+            }
+        }
+
+        &__subtitle {
+            font-family: var(--second-family);
+            font-weight: 400;
+            font-size: 28px;
+            letter-spacing: -0.02em;
+            color: var(--pink-100);
+          margin: 0;
+        }
+
+        &__title {
+            font-weight: 700;
+            font-size: 70px;
+            letter-spacing: -0.04em;
+            color: var(--black-100);
+            padding-bottom: 24px;
+        }
+
+        &__descr {
+            font-weight: 400;
+            font-size: 18px;
+            line-height: 178%;
+            letter-spacing: -0.04em;
+            color: var(--black-50);
+            padding-bottom: 32px;
+        }
+
+        &__btn-block {
+            @include flex;
+            gap: 16px;
+            padding-bottom: 64px;
+        }
+
+        &__customers {
+            @include flex;
+            gap: 16px;
+            padding-bottom: 38px;
+
+            &-info {
+                display: flex;
+                flex-direction: column;
+                gap: 8px;
+            }
+
+            &-subtitle {
+                font-weight: 700;
+                font-size: 14px;
+                letter-spacing: -0.04em;
+                color: var(--black-100);
+            }
+
+            &-star {
+                font-weight: 400;
+                font-size: 14px;
+                letter-spacing: -0.04em;
+                color: var(--black-100);
+
+            }
+
+            &-number {
+                font-weight: 700;
+                font-size: 14px;
+                letter-spacing: -0.04em;
+                color: var(--black-100);
+                padding-left: 8px;
+            }
+        }
+
+        &__download {
+            &-descr {
+                font-weight: 500;
+                font-size: 14px;
+                letter-spacing: -0.04em;
+                color: var(--black-50);
+                padding-bottom: 16px;
+            }
+
+            &-img {
+                @include flex;
+                gap: 16px;
+            }
+        }
+
+
+}
