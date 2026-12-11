@@ -1,9 +1,4 @@
 
-import { Routes } from 'react-router'
-
-
-import { Route } from 'react-router'
-import Home from './pages/Home/Home'
 import Header from './components/Header/Header'
 import Hero from './pages/Hero/Hero'
 import About from './pages/About/About'

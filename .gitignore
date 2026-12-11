@@ -11,6 +11,20 @@ node_modules
 dist
 dist-ssr
 *.local
+coverage
+.netlify
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Generated Sass source maps
+src/**/*.css.map
 
 # Editor directories and files
 .vscode/*
