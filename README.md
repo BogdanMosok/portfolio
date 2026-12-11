@@ -1,16 +1,63 @@
-# React + Vite
+# Fofood
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive bakery and food shop application built from an existing React project and styled to follow its Figma design reference.
 
-Currently, two official plugins are available:
+This branch contains the Fofood project at the repository root.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+- Home and About pages, plus Menu, product details, Blog, article details, Favorites, Cart, and Contact routes.
+- Responsive navigation and layouts for desktop, tablet, and mobile screens.
+- Product category filtering, product detail views, favorites, and a cart with quantity controls. Cart and favorites are saved in browser local storage.
+- GSAP entrances, scroll reveals, subtle hover motion, smooth anchor scrolling, and a Flip transition for menu filtering. Animations respect `prefers-reduced-motion`.
+- Forms validate input but do not submit data: newsletter, contact messaging, coupon validation, and checkout have no connected service.
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+## Stack
 
-## Expanding the ESLint configuration
+- React 19 and TypeScript
+- Vite
+- Sass/SCSS
+- React Router
+- GSAP with `@gsap/react`, ScrollTrigger, ScrollToPlugin, and Flip
+- Oxlint
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Requirements
+
+Use Node.js `^20.19.0` or `>=22.12.0` with npm.
+
+## Development
+
+```bash
+cd fofood
+npm ci
+npm run dev
+```
+
+Vite prints the local development URL after startup.
+
+## Build and checks
+
+```bash
+npm run build
+npm run lint
+npm test
+npm run preview
+```
+
+The production output is generated in `dist/`; it is excluded from Git.
+
+## Routes
+
+| Route | Page |
+| --- | --- |
+| `/` | Home |
+| `/about` | About |
+| `/menu` | Menu |
+| `/menu/:id` | Product details |
+| `/blog` | Blog |
+| `/blog/:id` | Article details |
+| `/favorites` | Favorites |
+| `/cart` | Cart |
+| `/contact` | Contact |
+
+No environment variables are required. No backend or external API is configured.
