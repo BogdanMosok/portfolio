@@ -1,0 +1,18 @@
+[build]
+  command = "python build.py && python check.py"
+  publish = "dist"
+
+[build.environment]
+  PYTHON_VERSION = "3.12"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+[[headers]]
+  for = "/Inter.woff2"
+  [headers.values]
+    Cache-Control = "public, max-age=604800, must-revalidate"

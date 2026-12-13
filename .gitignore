@@ -36,3 +36,11 @@ src/**/*.css.map
 *.njsproj
 *.sln
 *.sw?
+
+# Local Python and export artifacts
+__pycache__/
+*.py[cod]
+.venv/
+.openai/
+*.zip
+*.bundle
